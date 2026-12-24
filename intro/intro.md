@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac equation; critical charge; finite nucleus; charge distribution; Jensen's inequality; certified computation.
 
-*Version 1.0, 2026-12-24. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-24. DOI: [10.5281/zenodo.25610954](https://doi.org/10.5281/zenodo.25610954). This text is licensed under CC BY 4.0.*
 
 # The question {#sec.question}
 

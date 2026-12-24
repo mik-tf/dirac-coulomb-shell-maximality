@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac equation, critical charge, finite nucleus, extremal problem, Riccati equation, Jensen inequality, interval arithmetic.
 
-*Version 1.0, 2026-12-24. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-24. DOI: [10.5281/zenodo.25610954](https://doi.org/10.5281/zenodo.25610954). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -429,7 +429,7 @@ The results concern one electron in the channel $\kappa=-1$ in the field of a sp
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/dirac-coulomb-shell-maximality; the archived DOI is added in version 1.0.1. The repository contains:
+The code and data are archived at https://github.com/mik-tf/dirac-coulomb-shell-maximality (DOI: 10.5281/zenodo.25610954). The repository contains:
 
 - `code/cert_shell_maximality.c`, the interval program for Lemma \ref{lem:cert}, the exponents and the critical charges, and `code/run_cert.sh`, which compiles and runs it;
 - `code/crosscheck_mpmath.py`, a floating-point recomputation of the same numbers with a different method, which is not part of the proof;
