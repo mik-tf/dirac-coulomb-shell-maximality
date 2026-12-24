@@ -1,0 +1,5 @@
+name = "ShellMaximality"
+defaultTargets = ["ShellMaximality"]
+
+[[lean_lib]]
+name = "ShellMaximality"

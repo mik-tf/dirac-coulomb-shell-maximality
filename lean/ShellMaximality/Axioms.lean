@@ -1,0 +1,22 @@
+import ShellMaximality
+#print axioms ShellMaximality.completed_square
+#print axioms ShellMaximality.riccati
+#print axioms ShellMaximality.uv_derivative
+#print axioms ShellMaximality.rv_derivative
+#print axioms ShellMaximality.test_function
+#print axioms ShellMaximality.integrand_difference
+#print axioms ShellMaximality.sq_nonneg'
+#print axioms ShellMaximality.tangent
+#print axioms ShellMaximality.wsum_mono
+#print axioms ShellMaximality.wsum_affine
+#print axioms ShellMaximality.jensen_inv
+#print axioms ShellMaximality.inv_potential_le
+#print axioms ShellMaximality.one_sphere
+#print axioms ShellMaximality.h_derivative
+#print axioms ShellMaximality.B_derivative_inside
+#print axioms ShellMaximality.B_derivative_outside
+#print axioms ShellMaximality.Psi_derivative_inside
+#print axioms ShellMaximality.Psi_derivative_outside
+#print axioms ShellMaximality.bracket_ge
+#print axioms ShellMaximality.Psi_inside_pos
+#print axioms ShellMaximality.Psi_outside_pos

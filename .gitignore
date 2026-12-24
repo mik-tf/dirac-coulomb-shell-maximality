@@ -1,0 +1,7 @@
+lean/.lake/
+lean/lake-manifest.json
+__pycache__/
+*.pyc
+build/
+code/cert_O0
+code/cert_O2

@@ -1,0 +1,32 @@
+{
+  "title": "Shell maximality for the critical Dirac charge of a finite nucleus at fixed root mean square radius",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirac-coulomb-shell-maximality",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Among all spherical charge distributions of compact support, with finite potential at the centre and root mean square radius at most R, the thin shell of radius R has the largest critical charge for the Dirac equation, and it is the only maximiser, for every R. This settles the shell maximality conjecture of an earlier paper (doi:10.5281/zenodo.25571369). The same holds at every radius with a moment of any order p at least 1.892 in place of the second, and fails at small radii for every p below 1.8705. Certified critical charges are given for the shell, the uniform ball and a truncated Fermi law at root mean square radius 6, 7 and 8 fm.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirac equation",
+    "critical charge",
+    "finite nucleus",
+    "extremal problem",
+    "Riccati equation",
+    "Jensen inequality",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

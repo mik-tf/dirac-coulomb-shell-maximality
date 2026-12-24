@@ -1,0 +1,43 @@
+crosscheck_mpmath: values recomputed with 30 digits (Fermi law: double precision)
+rms 6 fm, Z_crit(shell): agrees to 1.0e-18
+rms 6 fm, Z_crit(ball): agrees to 1.0e-18
+rms 6 fm, Fermi law has this rms radius to 1e-10: yes
+rms 6 fm, Z_crit(Fermi): agrees to 1.0e-8
+rms 7 fm, Z_crit(shell): agrees to 1.0e-18
+rms 7 fm, Z_crit(ball): agrees to 1.0e-18
+rms 7 fm, Fermi law has this rms radius to 1e-10: yes
+rms 7 fm, Z_crit(Fermi): agrees to 1.0e-8
+rms 8 fm, Z_crit(shell): agrees to 1.0e-18
+rms 8 fm, Z_crit(ball): agrees to 1.0e-18
+rms 8 fm, Fermi law has this rms radius to 1e-10: yes
+rms 8 fm, Z_crit(Fermi): agrees to 1.0e-8
+limit R -> 0, M: agrees to 1.0e-18
+limit R -> 0, p_loc: agrees to 1.0e-18
+limit R -> 0, p_far: agrees to 1.0e-18
+limit R -> 0, p_suf: agrees to 1.0e-18
+R = 0.1 fm, p_loc: agrees to 1.0e-18
+R = 0.1 fm, p_far: agrees to 1.0e-18
+R = 0.1 fm, sufficient conditions hold at p = 1.8761: yes
+R = 1.0 fm, p_loc: agrees to 1.0e-18
+R = 1.0 fm, p_far: agrees to 1.0e-18
+R = 1.0 fm, sufficient conditions hold at p = 1.8633: yes
+R = 7.0 fm, p_loc: agrees to 1.0e-18
+R = 7.0 fm, p_far: agrees to 1.0e-18
+R = 7.0 fm, sufficient conditions hold at p = 1.8365: yes
+R = 10.0 fm, p_loc: agrees to 1.0e-18
+R = 10.0 fm, p_far: agrees to 1.0e-18
+R = 10.0 fm, sufficient conditions hold at p = 1.8280: yes
+R = 20.0 fm, p_loc: agrees to 1.0e-18
+R = 20.0 fm, p_far: agrees to 1.0e-18
+R = 20.0 fm, sufficient conditions hold at p = 1.8055: yes
+p = 1/1, ball of radius 1 fm, ball minus shell: agrees to 1.0e-18
+p = 1/1, ball of radius 7 fm, ball minus shell: agrees to 1.0e-18
+p = 1/1, ball of radius 20 fm, ball minus shell: agrees to 1.0e-18
+p = 3/2, ball of radius 1 fm, ball minus shell: agrees to 1.0e-18
+p = 3/2, ball of radius 7 fm, ball minus shell: agrees to 1.0e-18
+p = 3/2, ball of radius 20 fm, ball minus shell: agrees to 1.0e-18
+p = 1.892, one sign change of F at 169 grid points (w, k w^2): yes
+p = 1.892, h_p(0) > 0 at the same points: yes
+bound outside the shell: 2/(1 + (1 - cot 1)^2) < 1.773: yes
+0 failed
+ALL CROSSCHECKS PASSED

@@ -1,0 +1,31 @@
+✔ [8/12] Built ShellMaximality.Kernel (779ms)
+✔ [10/12] Built ShellMaximality (208ms)
+Build completed successfully (12 jobs).
+lake build exit 0
+== axioms
+'ShellMaximality.completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.uv_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.rv_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.test_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.integrand_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.wsum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.wsum_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.jensen_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.inv_potential_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.one_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.h_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.B_derivative_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.B_derivative_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.Psi_derivative_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.Psi_derivative_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.bracket_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.Psi_inside_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellMaximality.Psi_outside_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom print exit 0
+== leanchecker
+leanchecker exit 0
+== forbidden words (expect none)
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)

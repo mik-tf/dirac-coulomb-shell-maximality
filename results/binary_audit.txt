@@ -1,0 +1,23 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -fno-builtin
+cert_O0.txt and cert_O2.txt: byte-identical
+== cert_O0
+	linux-vdso.so.1
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6
+	/lib64/ld-linux-x86-64.so.2
+fused multiply-add instructions: 0
+hardware square roots: 0
+x87 transcendentals: 0
+any scalar or packed SSE/AVX floating arithmetic: 0
+any x87 instruction: 0
+undefined symbols: __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fflush@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 memset@GLIBC_2.2.5 printf@GLIBC_2.2.5 sprintf@GLIBC_2.2.5 __stack_chk_fail@GLIBC_2.4 
+== cert_O2
+	linux-vdso.so.1
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6
+	/lib64/ld-linux-x86-64.so.2
+fused multiply-add instructions: 0
+hardware square roots: 0
+x87 transcendentals: 0
+any scalar or packed SSE/AVX floating arithmetic: 0
+any x87 instruction: 0
+undefined symbols: __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fflush@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 __printf_chk@GLIBC_2.3.4 __sprintf_chk@GLIBC_2.3.4 __stack_chk_fail@GLIBC_2.4 
